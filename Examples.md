@@ -1,4 +1,4 @@
-# API EXAMPLE
+# API example
 1. Download the repository and install dependencies
 ```
 !git clone https://github.com/saaresearch/ODRS.git
