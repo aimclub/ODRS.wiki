@@ -1,4 +1,7 @@
 # API example
+
+### Illustrative example: [Example API](https://github.com/saaresearch/ODRS/blob/develop/examples/api_example.ipynb)
+
 1. Download the repository and install dependencies
 ```
 !git clone https://github.com/saaresearch/ODRS.git
@@ -48,7 +51,7 @@ cd ODRS/
 !pip install -r requirements.txt 
 ```
 ## ML Recommendation System
-### Illustrative example: [Example](#installation)
+### Illustrative example: [Example](https://github.com/saaresearch/ODRS/blob/develop/examples/example.ipynb)
 
 1. ```cd ODRS/```;
 2. Put your dataset in yolo format in the user_datasets/yolo directory;
@@ -58,7 +61,7 @@ cd ODRS/
 6. Run script: ```python3 ml_model_optimizer.py```.
 
 ## Model traning 
-### Illustrative example: [Example](../examples/example.ipynb)
+### Illustrative example: [Example](https://github.com/saaresearch/ODRS/blob/develop/examples/example.ipynb)
 
 1. ```cd ODRS/```;
 2. Put your dataset in yolo format in the user_datasets/yolo directory;
