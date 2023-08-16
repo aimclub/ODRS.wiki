@@ -58,7 +58,7 @@ cd ODRS/
 6. Run script: ```python3 ml_model_optimizer.py```.
 
 ## Model traning 
-### Illustrative example: [Example](examples/example.ipynb)
+### Illustrative example: [Example](ODRS/examples/example.ipynb)
 
 1. ```cd ODRS/```;
 2. Put your dataset in yolo format in the user_datasets/yolo directory;
