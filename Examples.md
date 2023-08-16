@@ -5,7 +5,7 @@
 %cd ODRS/
 !pip install -r requirements.txt 
 %cd ..
-```
+``` python
 2. To use our recommender system, run the following code:
  * job - current task (ml_recommend / object_detection);
  * path - Path to a set of images in yolo format;
