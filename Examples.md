@@ -3,7 +3,7 @@
 ### Illustrative example: [Example API](https://github.com/saaresearch/ODRS/blob/develop/examples/api_example.ipynb)
 
 1. Download the repository and install dependencies
-```
+```python
 !git clone https://github.com/saaresearch/ODRS.git
 %cd ODRS/
 !pip install -r requirements.txt 
