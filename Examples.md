@@ -17,7 +17,7 @@
  * accuracy - If you want max accuracy choose 10. For lower accuracy 1 (1 - 10);
  * speed - If you want max speed choose 5. For lower speed 1 (1 - 5);
 
-```
+```python
 from ODRS.ODRS.api.odrs import ODRS
 odrs = ODRS(job="ml_recommend", data_path='/media/farm/ssd_1_tb_evo_sumsung/ODRS/user_datasets/yolo/Aerial_Maritime', classes="classes.txt",
               gpu=True, accuracy=10, speed=1)
@@ -31,7 +31,7 @@ odrs.fit()
  * gpu-count - Number of video cards involved in training;
  * select_gpu - Numbers of selected video cards("0,1,2" / "cpu" if gpu-count == 0);
  * config_path - The name of the configuration that will be generated automatically;
-```
+```python
 from ODRS.ODRS.api.odrs import ODRS
 #init object with parameters
 odrs_1 = ODRS(job="object_detection", data_path = '/media/farm/ssd_1_tb_evo_sumsung/ODRS/user_datasets/yolo/Aerial_Maritime', classes = "classes.txt",
@@ -45,7 +45,7 @@ odrs_1.fit()
 # Example
 
 1. Download the repository and install dependencies
-```
+```python
 !git clone https://github.com/saaresearch/ODRS.git
 cd ODRS/
 !pip install -r requirements.txt 
